@@ -1,6 +1,6 @@
 # 📱 Data Insights App with AI Agent
 
-An intelligent data insights application that helps users query and analyze mobile phone data using an AI agent powered by OpenAI GPT-4o. The application features function calling, safety mechanisms, Jira integration for support tickets, and a modern Streamlit UI.
+An intelligent data insights application that helps users query and analyze mobile phone data using an AI agent. The application features function calling, safety mechanisms, Jira integration for support tickets, and a modern Streamlit UI.
 
 ## 🌟 Features
 
@@ -34,7 +34,7 @@ uv venv python 3.12
 uv sync
 ```
 
-The `requirements.txt` includes:
+The `pyproject.toml` includes:
 - `streamlit` - Web UI framework
 - `openai` - OpenAI API client
 - `pandas` - Data manipulation
@@ -124,13 +124,13 @@ When you launch the app, you'll see:
 - **Data Visualizations**: Charts showing price distribution, top brands, OS distribution, and 5G support
 - **Sample Queries**: Pre-defined example queries to help you get started
 
-![App Startup - Dashboard with metrics and charts](screenshots/01_dashboard.png)
+![App Startup - Dashboard with metrics and charts](screenshots/UI_screenshot_1.png)
 
 ### 2. Using Sample Queries
 
 Click on any sample query button (e.g., "What are the top 5 most expensive phones?"):
 
-![Sample Query Click](screenshots/02_sample_query.png)
+![Sample Query Click](screenshots/UI_screenshot_2.png)
 
 ### 3. AI Agent Processing
 
@@ -140,7 +140,7 @@ The agent processes your query using function calling:
 - Executes function calls with parameters
 - Returns formatted results
 
-![Agent Response with Results](screenshots/03_agent_response.png)
+![Agent Response with Results](screenshots/UI_screenshot_3.png)
 
 **Console Output:**
 ```
@@ -161,13 +161,13 @@ Type your own questions in the chat input:
 - "Find phones with 5G support and 12GB RAM"
 - "Compare average prices between Android and iOS"
 
-![Custom Query Example](screenshots/04_custom_query.png)
+![Custom Query Example](screenshots/most_expensive_phones_function_call.png)
 
 ### 5. Viewing Function Calls
 
 Expand the "View Function Calls" section to see technical details:
 
-![Function Call Details](screenshots/05_function_calls.png)
+![Function Call Details](screenshots/terminal_log_1.png)
 
 ### 6. Creating Support Tickets
 
@@ -179,7 +179,7 @@ When the agent suggests human help or you explicitly request it:
 4. Fill in the form with your issue details
 5. Submit to create a Jira ticket
 
-![Support Ticket Creation](screenshots/06_support_ticket.png)
+![Support Ticket Creation](screenshots/support_ticket_creation_flow.png)
 
 **Console Output:**
 ```
@@ -188,7 +188,7 @@ When the agent suggests human help or you explicitly request it:
 2025-11-16 10:40:14 - support_ticket - INFO - Successfully created ticket: SUP-123
 ```
 
-![Ticket Success Message](screenshots/07_ticket_created.png)
+![Ticket Success Message](screenshots/jira_ticket.png)
 
 ### 7. Safety Features in Action
 
